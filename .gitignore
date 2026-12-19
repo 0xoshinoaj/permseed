@@ -1,0 +1,24 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 機密與本機設定
+.env
+
+# 派生結果（含助記詞與地址）
+output/
+
+# 離線餘額清單
+data/
+*.tsv
+*.tsv.gz
+*.txt.gz
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
